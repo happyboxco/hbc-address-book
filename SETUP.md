@@ -29,7 +29,7 @@ There are two parts:
 The app files are in the repository <https://github.com/happyboxco/hbc-address-book>.
 
 1. **Turn on GitHub Pages (once):** in the repository, open **Settings → Pages**. Under *Build and deployment*, set Source to **Deploy from a branch**, Branch to **main**, and folder to **/ (root)**, then click **Save**.
-   After a minute or two, the app is live at **<https://happyboxco.github.io/hbc-address-book/>**.
+   After a minute or two, the app is live at **<https://address.happyboxco.in/>** (also reachable at <https://happyboxco.github.io/hbc-address-book/>, which redirects there).
 2. **Add your server link (recommended):** on GitHub, open `index.html` and click the ✏️ pencil to edit. Near the bottom, find this line:
    ```js
    const API_URL = '';
